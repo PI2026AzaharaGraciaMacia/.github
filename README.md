@@ -15,6 +15,7 @@ La organización puede estructurarse alrededor de repositorios como los siguient
 | `CodigoSistemaReservas` | Código fuente Java del sistema gestor de reservas. |
 | `scriptsSQLSistemaGestorReservas` | Scripts SQL para la creación y gestión de la base de datos MariaDB. |
 | `DocumentacionSistemaGestorReservas` | Documentación de la API del sistema. |
+| `InstalacionXAMPPyNAS` | PDFs con las entregas realizadas para SI |
 | `.github` | Configuración común y README del perfil de la organización. |
 
 ## Visión del proyecto
